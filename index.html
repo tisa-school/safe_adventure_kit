@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7ef">
+  <meta name="description" content="Your pocket companion for getting outside and finding your way home.">
+  <title>Safe Adventure Kit</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/app-icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-content">
+      <a class="brand" href="#home" data-home>
+        <span class="brand-mark" data-icon="mountain"></span>
+        <span>Safe Adventure<span class="brand-kit"> Kit</span></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#home" class="nav-item active" data-home aria-current="page"><span data-icon="home"></span>Home</a>
+        <button class="nav-item" type="button" data-open="maps"><span data-icon="map"></span>Maps</button>
+        <button class="nav-item" type="button" data-open="games"><span data-icon="game"></span>Games</button>
+        <button class="nav-item" type="button" data-open="camera"><span data-icon="camera"></span>Camera</button>
+      </nav>
+      <button class="header-sos" type="button" data-open="sos"><span data-icon="siren"></span>SOS</button>
+    </div>
+  </header>
+
+  <main id="home" class="shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <div class="hero-label"><span data-icon="compass"></span> YOUR POCKET ADVENTURE BUDDY</div>
+        <h1 id="hero-title">Adventure awaits!</h1>
+        <p>Explore with confidence, stay connected, and always have a way to find home.</p>
+        <button type="button" class="hero-button" data-open="maps"><span data-icon="navigation"></span> Find my way home <span data-icon="arrow"></span></button>
+      </div>
+    </section>
+
+    <section class="toolkit" aria-labelledby="tools-title">
+      <div class="section-head">
+        <div>
+          <h2 id="tools-title">Your adventure toolkit</h2>
+          <p>Everything you need for the trail and beyond.</p>
+        </div>
+        <span class="connection" id="connection"><span></span> <span id="connection-label">Online</span></span>
+      </div>
+      <div class="tools">
+        <button class="tool maps" type="button" data-open="maps">
+          <span class="tool-top"><span class="tool-icon" data-icon="map"></span><span class="tool-arrow" data-icon="arrow-up"></span></span>
+          <strong>Maps &amp; Home</strong><span class="tool-description">Find where you are and get directions home.</span>
+        </button>
+        <button class="tool contacts" type="button" data-open="contacts">
+          <span class="tool-top"><span class="tool-icon" data-icon="message"></span><span class="tool-arrow" data-icon="arrow-up"></span></span>
+          <strong>Stay in Touch</strong><span class="tool-description">Text or call someone you trust.</span>
+        </button>
+        <button class="tool camera" type="button" data-open="camera">
+          <span class="tool-top"><span class="tool-icon" data-icon="camera"></span><span class="tool-arrow" data-icon="arrow-up"></span></span>
+          <strong>Trail Camera</strong><span class="tool-description">Capture the little wonders you find.</span>
+        </button>
+        <button class="tool games" type="button" data-open="games">
+          <span class="tool-top"><span class="tool-icon" data-icon="game"></span><span class="tool-arrow" data-icon="arrow-up"></span></span>
+          <strong>Adventure Games</strong><span class="tool-description">Play a few trail games, even offline.</span>
+        </button>
+      </div>
+    </section>
+
+    <div class="extras">
+      <section class="extra home-extra" aria-labelledby="home-title">
+        <span class="extra-icon" data-icon="home"></span>
+        <div>
+          <h3 id="home-title">Your home base</h3>
+          <p id="home-summary">Save a place to find your way back to.</p>
+          <button class="text-button" type="button" data-open="home-edit"><span id="home-action">Set home location</span><span data-icon="arrow"></span></button>
+        </div>
+      </section>
+      <section class="extra tip" aria-labelledby="tip-title">
+        <span class="extra-icon" data-icon="sprout"></span>
+        <div>
+          <h3 id="tip-title">Trail tip</h3>
+          <p>Tell someone where you’re going and when you’ll be back before heading out.</p>
+        </div>
+        <span class="tip-decoration" data-icon="trees" aria-hidden="true"></span>
+      </section>
+    </div>
+  </main>
+  <footer class="shell footer"><span data-icon="mountain"></span> Safe Adventure Kit <span class="footer-dot">·</span> <button type="button" class="text-button" data-open="offline">Using the kit offline</button></footer>
+  <dialog id="panel" aria-labelledby="panel-title">
+    <div class="dialog-shell">
+      <form method="dialog" class="close-form"><button aria-label="Close" class="close-button" data-icon="x"></button></form>
+      <div id="panel-body"></div>
+    </div>
+  </dialog>
+</body>
+</html>
